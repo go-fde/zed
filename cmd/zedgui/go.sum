@@ -3,10 +3,10 @@ github.com/ebitengine/purego v0.11.3 h1:OB+JLpdm7ioymhyA+6s5kbb/uOuYycAgL8NNTFc5
 github.com/ebitengine/purego v0.11.3/go.mod h1:DCHPP08djqhNSoTfImcnHYQRZmd0qhakvrozqaEYhGQ=
 github.com/go-authn/harden v0.2.0 h1:xPWLSeelcFEo4gJU5aTNWngZn6R/VQ9bTGDx3BRrUb0=
 github.com/go-authn/harden v0.2.0/go.mod h1:sceLxhnMHtExHEp9bU8XHKCw2fp+WFjh6Ri6Yxu2aVA=
-github.com/go-authn/sdcreds v0.4.5 h1:8X6a0cmUk5PE0DSG2Xy3RLKEhmRLTwd5sVKb+i3EdFg=
-github.com/go-authn/sdcreds v0.4.5/go.mod h1:cNbSoMyP/Ymf0a5GaM79dtt1wmxj3WpTXdY0csdxjzw=
-github.com/go-authn/secretsource v0.13.0 h1:h2AFsK1QCBNkn57E9Urt2TH+BOcO3bb7M5LHYfwTj/0=
-github.com/go-authn/secretsource v0.13.0/go.mod h1:bOvQcE1wcRZ3wEbo1UDrkhH1wjgtnp7p8aE88t/NdC4=
+github.com/go-authn/sdcreds v0.6.0 h1:9PBwOV1Jbvkfl0iqcTqn+yr7MhXbawV3bgLvb7tWw7M=
+github.com/go-authn/sdcreds v0.6.0/go.mod h1:DLKMot0AbZBEO767oFCuUTJghRovBm55JDLgUKht9ho=
+github.com/go-authn/secretsource v0.14.1 h1:O0uTo/D9EGyKZeo/WbGs2guwGvggssaK18AG8hQNBec=
+github.com/go-authn/secretsource v0.14.1/go.mod h1:eHJp0/2iVth/AjiSwkb2Zzavmo5/cMlpw5ul/LppkEk=
 github.com/go-freedesktop/secretservice v0.4.0 h1:PV2fLZ/ZsL2R5T6CMBOQ/5lmwP73rUJ1PN0FG6v5gQ0=
 github.com/go-freedesktop/secretservice v0.4.0/go.mod h1:JQ2M/y+g4Img7KM2bleUTz2EruH9fpkJ4GHqQpYVAMo=
 github.com/go-macos/accessibility v0.6.1 h1:4MowHTwMhUciyDI1tC85Xqw2TfeL5813Hc8vONrqOIw=
@@ -15,6 +15,12 @@ github.com/go-macos/keychain v0.3.1 h1:pH/sxiVCTqj2rafKiWsufWKrRlHZ7YRNiePgrMieR
 github.com/go-macos/keychain v0.3.1/go.mod h1:R+xl/40QhjhgzncuCdZLe/fRvg9UEeOIvOzMxtymHs4=
 github.com/go-macos/objc v0.12.0 h1:/WmB4C1CQd5RkqBRvnHNljEFtOTvytPA9fkD87xuJVQ=
 github.com/go-macos/objc v0.12.0/go.mod h1:ao+SmTFBrkZdP+488hFTrSFvCtJ36McKKhNNOlcFXrQ=
+github.com/go-tpm2/common v0.3.0 h1:Ay8fA+z4hl6Ldw+IUVEMXEcyqFXWevRDsoSoT2HMGQM=
+github.com/go-tpm2/common v0.3.0/go.mod h1:KZ+rdlHaBGCV+WGaqxRE+LOwzKPEYzHc5SetpKtWPf8=
+github.com/go-tpm2/devtpm v0.4.0 h1:wzEGQlcdLAqAQkIzI7Jt+KHQQ9ukc/xr35rXMe2RRu4=
+github.com/go-tpm2/devtpm v0.4.0/go.mod h1:BSizsK3cFToHFhvCCMa+QHd7cWpA3jNVU26KBWRL2r8=
+github.com/go-tpm2/tpm2 v0.13.0 h1:ONmZkAOfZpDUGFmO/cU2fT20rtNze+93ZKdbXmlsGgU=
+github.com/go-tpm2/tpm2 v0.13.0/go.mod h1:4eq6n5+v+2hC4t5LAq5UO7DnyRf1anrGLyEe3pr7DeQ=
 github.com/godbus/dbus/v5 v5.2.4 h1:F2gUCy++NMIxGmo9J+z5le/+ZC8W1OgeR51P4i9ZB/U=
 github.com/godbus/dbus/v5 v5.2.4/go.mod h1:3AAv2+hPq5rdnr5txxxRwiGjPXamgoIHgz9FPBfOp3c=
 github.com/inconshreveable/mousetrap v1.1.0 h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8=
